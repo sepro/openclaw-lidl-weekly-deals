@@ -1,0 +1,952 @@
+[
+  {
+    "id": "10033850",
+    "name": "Champignons middel",
+    "brand": null,
+    "category": "Groenten en fruit",
+    "regular_price": null,
+    "discounted_price": 1.69,
+    "quantity": "500 g",
+    "special_conditions": null
+  },
+  {
+    "id": "10033475",
+    "name": "Eetsinaasappelen",
+    "brand": null,
+    "category": "Groenten en fruit",
+    "regular_price": 3.19,
+    "discounted_price": 2.19,
+    "quantity": "2 kg",
+    "special_conditions": "Met je Lidl Plus-app"
+  },
+  {
+    "id": "10033852",
+    "name": "Rubis gold-appelen",
+    "brand": null,
+    "category": "Groenten en fruit",
+    "regular_price": 6.98,
+    "discounted_price": 3.49,
+    "quantity": "2 x 1 kg",
+    "special_conditions": "Met je Lidl Plus-app"
+  },
+  {
+    "id": "10033854",
+    "name": "Sperziebonen",
+    "brand": null,
+    "category": "Groenten en fruit",
+    "regular_price": 2.19,
+    "discounted_price": 1.75,
+    "quantity": "500 g",
+    "special_conditions": null
+  },
+  {
+    "id": "10033856",
+    "name": "Kerstrostomaten XXL",
+    "brand": null,
+    "category": "Groenten en fruit",
+    "regular_price": 3.49,
+    "discounted_price": 1.75,
+    "quantity": "650 g",
+    "special_conditions": null
+  },
+  {
+    "id": "10033858",
+    "name": "Oesterzwammen",
+    "brand": null,
+    "category": "Groenten en fruit",
+    "regular_price": null,
+    "discounted_price": 2.39,
+    "quantity": "200 g",
+    "special_conditions": null
+  },
+  {
+    "id": "10033860",
+    "name": "Kastanjechampignons",
+    "brand": null,
+    "category": "Groenten en fruit",
+    "regular_price": null,
+    "discounted_price": 1.99,
+    "quantity": "250 g",
+    "special_conditions": null
+  },
+  {
+    "id": "10033862",
+    "name": "Fijne champignons",
+    "brand": null,
+    "category": "Groenten en fruit",
+    "regular_price": null,
+    "discounted_price": 1.29,
+    "quantity": "250 g",
+    "special_conditions": null
+  },
+  {
+    "id": "10033864",
+    "name": "Champignonmix",
+    "brand": null,
+    "category": "Groenten en fruit",
+    "regular_price": 2.49,
+    "discounted_price": 1.74,
+    "quantity": "200 g",
+    "special_conditions": null
+  },
+  {
+    "id": "10033866",
+    "name": "Aardappelen Princesse Amandine",
+    "brand": null,
+    "category": "Groenten en fruit",
+    "regular_price": 4.59,
+    "discounted_price": 2.49,
+    "quantity": "1,5 kg",
+    "special_conditions": null
+  },
+  {
+    "id": "10033868",
+    "name": "Romatomaten XXL",
+    "brand": null,
+    "category": "Groenten en fruit",
+    "regular_price": 4.04,
+    "discounted_price": 2.69,
+    "quantity": "1,5 kg",
+    "special_conditions": null
+  },
+  {
+    "id": "10033882",
+    "name": "Gekookte gamba's",
+    "brand": null,
+    "category": "Vis",
+    "regular_price": 6.65,
+    "discounted_price": 4.65,
+    "quantity": "500 g",
+    "special_conditions": "Met je Lidl Plus-app"
+  },
+  {
+    "id": "10033511",
+    "name": "Zalmfilet met huid",
+    "brand": null,
+    "category": "Vis",
+    "regular_price": 10.58,
+    "discounted_price": 6.99,
+    "quantity": "500 g",
+    "special_conditions": null
+  },
+  {
+    "id": "10033884",
+    "name": "Scholfilet",
+    "brand": null,
+    "category": "Vis",
+    "regular_price": null,
+    "discounted_price": 4.99,
+    "quantity": "240 g",
+    "special_conditions": null
+  },
+  {
+    "id": "10033886",
+    "name": "Geelvintonijn XXL",
+    "brand": null,
+    "category": "Vis",
+    "regular_price": 13.98,
+    "discounted_price": 9.99,
+    "quantity": "400 g",
+    "special_conditions": null
+  },
+  {
+    "id": "10033421",
+    "name": "Hindegebraad",
+    "brand": null,
+    "category": "Vlees",
+    "regular_price": null,
+    "discounted_price": 15.99,
+    "quantity": "600 g",
+    "special_conditions": null
+  },
+  {
+    "id": "10033870",
+    "name": "Boerenworst XXL",
+    "brand": null,
+    "category": "Vlees",
+    "regular_price": 7.9,
+    "discounted_price": 5.99,
+    "quantity": "780 g",
+    "special_conditions": null
+  },
+  {
+    "id": "10033872",
+    "name": "Varken & kalf bereid gehakt",
+    "brand": null,
+    "category": "Vlees",
+    "regular_price": 8.58,
+    "discounted_price": 5.99,
+    "quantity": "2 x 500 g",
+    "special_conditions": null
+  },
+  {
+    "id": "10033874",
+    "name": "Kalkoenfilet XXL",
+    "brand": null,
+    "category": "Vlees",
+    "regular_price": null,
+    "discounted_price": 7.99,
+    "quantity": "800 g",
+    "special_conditions": null
+  },
+  {
+    "id": "10033876",
+    "name": "Kippenschnitzel XXL",
+    "brand": null,
+    "category": "Vlees",
+    "regular_price": 12.76,
+    "discounted_price": 8.99,
+    "quantity": "1 kg",
+    "special_conditions": null
+  },
+  {
+    "id": "10033878",
+    "name": "Dunne lende XXL",
+    "brand": null,
+    "category": "Vlees",
+    "regular_price": null,
+    "discounted_price": 13.99,
+    "quantity": "700 g",
+    "special_conditions": null
+  },
+  {
+    "id": "10033880",
+    "name": "Hybride rundburger",
+    "brand": null,
+    "category": "Vlees",
+    "regular_price": 3.39,
+    "discounted_price": 2.69,
+    "quantity": "250 g",
+    "special_conditions": null
+  },
+  {
+    "id": "10033211",
+    "name": "DELUXE Varkenshaasje met pepersaus",
+    "brand": "DELUXE",
+    "category": "Vlees",
+    "regular_price": 8.99,
+    "discounted_price": 5.99,
+    "quantity": "450 g",
+    "special_conditions": "Met je Lidl Plus-app"
+  },
+  {
+    "id": "10033888",
+    "name": "Walnotenbroodje",
+    "brand": null,
+    "category": "Bakkerij",
+    "regular_price": null,
+    "discounted_price": 0.55,
+    "quantity": "85 g",
+    "special_conditions": null
+  },
+  {
+    "id": "10033890",
+    "name": "Pastel de nata",
+    "brand": null,
+    "category": "Bakkerij",
+    "regular_price": 2.94,
+    "discounted_price": 1.99,
+    "quantity": "6 x 58 g",
+    "special_conditions": null
+  },
+  {
+    "id": "10033892",
+    "name": "Pecannotenkoek",
+    "brand": null,
+    "category": "Bakkerij",
+    "regular_price": 5.1,
+    "discounted_price": 3.4,
+    "quantity": "6 x 86 g",
+    "special_conditions": "Met je Lidl Plus-app"
+  },
+  {
+    "id": "10033894",
+    "name": "Desembrood spelt met zonnebloempitten",
+    "brand": null,
+    "category": "Bakkerij",
+    "regular_price": 2.29,
+    "discounted_price": 1.59,
+    "quantity": "500 g",
+    "special_conditions": null
+  },
+  {
+    "id": "10033898",
+    "name": "ALLINI Freesecco alcoholvrije schuimwijn",
+    "brand": "ALLINI",
+    "category": "Promo",
+    "regular_price": 11.97,
+    "discounted_price": 7.98,
+    "quantity": "3 x 75 cl",
+    "special_conditions": "Met je Lidl Plus-app"
+  },
+  {
+    "id": "10033900",
+    "name": "Schuimwijn*",
+    "brand": null,
+    "category": "Promo",
+    "regular_price": 11.07,
+    "discounted_price": 7.38,
+    "quantity": "3 x 75 cl",
+    "special_conditions": "Met je Lidl Plus-app"
+  },
+  {
+    "id": "10033902",
+    "name": "FORMIL Vloeibaar wasmiddel",
+    "brand": "FORMIL",
+    "category": "Promo",
+    "regular_price": null,
+    "discounted_price": 8.99,
+    "quantity": null,
+    "special_conditions": null
+  },
+  {
+    "id": "10033904",
+    "name": "COMTE DE SENNEVAL Champagne Brut halve fles*",
+    "brand": "COMTE DE SENNEVAL",
+    "category": "Promo",
+    "regular_price": 37.47,
+    "discounted_price": 24.98,
+    "quantity": "3 x 37,5 cl",
+    "special_conditions": "Met je Lidl Plus-app"
+  },
+  {
+    "id": "10033906",
+    "name": "ALLINI Prosecco gold DOC Treviso*",
+    "brand": "ALLINI",
+    "category": "Promo",
+    "regular_price": 32.97,
+    "discounted_price": 21.98,
+    "quantity": "3 x 75 cl",
+    "special_conditions": "Met je Lidl Plus-app"
+  },
+  {
+    "id": "10033908",
+    "name": "Prosecco DOCG Valdobbiadene superiore*",
+    "brand": null,
+    "category": "Promo",
+    "regular_price": 25.47,
+    "discounted_price": 16.98,
+    "quantity": "3 x 75 cl",
+    "special_conditions": "Met je Lidl Plus-app"
+  },
+  {
+    "id": "10033910",
+    "name": "COCA-COLA Frisdrank",
+    "brand": "COCA-COLA",
+    "category": "Promo",
+    "regular_price": null,
+    "discounted_price": 2.09,
+    "quantity": "2 l",
+    "special_conditions": null
+  },
+  {
+    "id": "10033912",
+    "name": "Lebollé rosé spumante pinot*",
+    "brand": null,
+    "category": "Promo",
+    "regular_price": 29.97,
+    "discounted_price": 19.98,
+    "quantity": "3 x 75 cl",
+    "special_conditions": "Met je Lidl Plus-app"
+  },
+  {
+    "id": "10033914",
+    "name": "Crémant de Bourgogne AOC*",
+    "brand": null,
+    "category": "Promo",
+    "regular_price": 35.97,
+    "discounted_price": 23.98,
+    "quantity": "3 x 75 cl",
+    "special_conditions": "Met je Lidl Plus-app"
+  },
+  {
+    "id": "10033916",
+    "name": "CHUPA CHUPS, FRUITTELLA Snoep",
+    "brand": "CHUPA CHUPS, FRUITTELLA",
+    "category": "Promo",
+    "regular_price": 5.38,
+    "discounted_price": 2.69,
+    "quantity": "2 x 120 g",
+    "special_conditions": null
+  },
+  {
+    "id": "10033918",
+    "name": "FLORALYS Toiletpapier",
+    "brand": "FLORALYS",
+    "category": "Promo",
+    "regular_price": null,
+    "discounted_price": 7.99,
+    "quantity": null,
+    "special_conditions": null
+  },
+  {
+    "id": "10033920",
+    "name": "Chocoladekerstman",
+    "brand": null,
+    "category": "Promo",
+    "regular_price": 11.96,
+    "discounted_price": 5.98,
+    "quantity": "4 x 90 g",
+    "special_conditions": null
+  },
+  {
+    "id": "10033922",
+    "name": "Crémant de Loire AOC*",
+    "brand": null,
+    "category": "Promo",
+    "regular_price": 29.97,
+    "discounted_price": 19.98,
+    "quantity": "3 x75 cl",
+    "special_conditions": "Met je Lidl Plus-app"
+  },
+  {
+    "id": "10033924",
+    "name": "SCHWEPPES Premium mixers",
+    "brand": "SCHWEPPES",
+    "category": "Promo",
+    "regular_price": 11.98,
+    "discounted_price": 8.99,
+    "quantity": "2 x 4 x 20 cl",
+    "special_conditions": null
+  },
+  {
+    "id": "10033926",
+    "name": "AOSTE, MARCASSOU Salami",
+    "brand": "AOSTE, MARCASSOU",
+    "category": "Promo",
+    "regular_price": 11.97,
+    "discounted_price": 7.98,
+    "quantity": "3 x 150 g",
+    "special_conditions": null
+  },
+  {
+    "id": "10033928",
+    "name": "DR. OETKER, IMPERIAL Bakproducten",
+    "brand": "DR. OETKER, IMPERIAL",
+    "category": "Promo",
+    "regular_price": 1.38,
+    "discounted_price": 1.04,
+    "quantity": "verschillende inhouden",
+    "special_conditions": null
+  },
+  {
+    "id": "10033930",
+    "name": "APEROL SPRITZ Aperitivo*",
+    "brand": "APEROL SPRITZ",
+    "category": "Promo",
+    "regular_price": 11.45,
+    "discounted_price": 9.99,
+    "quantity": "70 cl",
+    "special_conditions": null
+  },
+  {
+    "id": "10033932",
+    "name": "CRODINO Alcoholvrij aperitief",
+    "brand": "CRODINO",
+    "category": "Promo",
+    "regular_price": 16.98,
+    "discounted_price": 12.74,
+    "quantity": "2 x 6 x 17,5 cl",
+    "special_conditions": null
+  },
+  {
+    "id": "10033934",
+    "name": "FUZE TEA Iced tea",
+    "brand": "FUZE TEA",
+    "category": "Promo",
+    "regular_price": null,
+    "discounted_price": 5.29,
+    "quantity": "4 x 500 ml",
+    "special_conditions": null
+  },
+  {
+    "id": "10033896",
+    "name": "Bubbels*",
+    "brand": null,
+    "category": "Promo",
+    "regular_price": 11.07,
+    "discounted_price": 7.38,
+    "quantity": "3 x 37,5 cl",
+    "special_conditions": "Met je Lidl Plus-app"
+  },
+  {
+    "id": "10033936",
+    "name": "Bitter*",
+    "brand": null,
+    "category": "Promo",
+    "regular_price": 19.39,
+    "discounted_price": 17.89,
+    "quantity": "70 cl",
+    "special_conditions": null
+  },
+  {
+    "id": "10033303",
+    "name": "DELUXE Kaaskroketten",
+    "brand": "DELUXE",
+    "category": "Food Thema B",
+    "regular_price": 3.99,
+    "discounted_price": 2.99,
+    "quantity": "4 x 75 g",
+    "special_conditions": null
+  },
+  {
+    "id": "10033365",
+    "name": "DELUXE Wilde Sockeye zalm",
+    "brand": "DELUXE",
+    "category": "Food Thema B",
+    "regular_price": 6.99,
+    "discounted_price": 4.99,
+    "quantity": "150 g",
+    "special_conditions": null
+  },
+  {
+    "id": "10033027",
+    "name": "DELUXE Salami",
+    "brand": "DELUXE",
+    "category": "Food Thema B",
+    "regular_price": null,
+    "discounted_price": 6.99,
+    "quantity": "3 x 120 g",
+    "special_conditions": null
+  },
+  {
+    "id": "10033161",
+    "name": "DELUXE Wildragout",
+    "brand": "DELUXE",
+    "category": "Food Thema B",
+    "regular_price": null,
+    "discounted_price": 7.99,
+    "quantity": "500 g",
+    "special_conditions": null
+  },
+  {
+    "id": "10033313",
+    "name": "DELUXE Antipasti",
+    "brand": "DELUXE",
+    "category": "Food Thema B",
+    "regular_price": null,
+    "discounted_price": 4.99,
+    "quantity": "150 g",
+    "special_conditions": null
+  },
+  {
+    "id": "10033315",
+    "name": "DELUXE Sint-jakobsschelpen",
+    "brand": "DELUXE",
+    "category": "Food Thema B",
+    "regular_price": 9.98,
+    "discounted_price": 7.49,
+    "quantity": "2 x 2 x 110 g",
+    "special_conditions": null
+  },
+  {
+    "id": "10033994",
+    "name": "JULES DESTROOPER Koekjes",
+    "brand": "JULES DESTROOPER",
+    "category": "Food Thema B",
+    "regular_price": null,
+    "discounted_price": 2.09,
+    "quantity": "100 g",
+    "special_conditions": null
+  },
+  {
+    "id": "10033123",
+    "name": "DELUXE Party dessert macarons",
+    "brand": "DELUXE",
+    "category": "Food Thema B",
+    "regular_price": null,
+    "discounted_price": 9.99,
+    "quantity": "36 x 13 g",
+    "special_conditions": null
+  },
+  {
+    "id": "10033209",
+    "name": "J.D. GROSS Minimelo",
+    "brand": "J.D. GROSS",
+    "category": "Food Thema B",
+    "regular_price": 6.98,
+    "discounted_price": 5.24,
+    "quantity": "2 x 85 g",
+    "special_conditions": null
+  },
+  {
+    "id": "10033227",
+    "name": "DELUXE Luxe giftbox pralines",
+    "brand": "DELUXE",
+    "category": "Food Thema B",
+    "regular_price": 8.99,
+    "discounted_price": 6.99,
+    "quantity": "220 g",
+    "special_conditions": null
+  },
+  {
+    "id": "10033261",
+    "name": "DELUXE Aperitieflepeltjes",
+    "brand": "DELUXE",
+    "category": "Food Thema B",
+    "regular_price": 11.98,
+    "discounted_price": 8.99,
+    "quantity": "2 x 180 g",
+    "special_conditions": null
+  },
+  {
+    "id": "10033311",
+    "name": "CHEF SELECT Aardappelkroketten",
+    "brand": "CHEF SELECT",
+    "category": "Food Thema B",
+    "regular_price": 2.69,
+    "discounted_price": 1.99,
+    "quantity": "340 g",
+    "special_conditions": null
+  },
+  {
+    "id": "10033992",
+    "name": "FERRERO Chocolade",
+    "brand": "FERRERO",
+    "category": "Food Thema B",
+    "regular_price": null,
+    "discounted_price": 4.99,
+    "quantity": "150 g",
+    "special_conditions": null
+  },
+  {
+    "id": "10033996",
+    "name": "Ham met peper",
+    "brand": null,
+    "category": "Food Thema B",
+    "regular_price": null,
+    "discounted_price": 4.99,
+    "quantity": "100 g",
+    "special_conditions": null
+  },
+  {
+    "id": "10033966",
+    "name": "Oakheart rum*",
+    "brand": null,
+    "category": "Food Thema A",
+    "regular_price": null,
+    "discounted_price": 20.59,
+    "quantity": "70 cl",
+    "special_conditions": null
+  },
+  {
+    "id": "10033968",
+    "name": "TRIPEL KARMELIET Triple*",
+    "brand": "TRIPEL KARMELIET",
+    "category": "Food Thema A",
+    "regular_price": null,
+    "discounted_price": 4.99,
+    "quantity": "75 cl",
+    "special_conditions": null
+  },
+  {
+    "id": "10033970",
+    "name": "FILLIERS Jenever*",
+    "brand": "FILLIERS",
+    "category": "Food Thema A",
+    "regular_price": null,
+    "discounted_price": 16.29,
+    "quantity": "70 cl",
+    "special_conditions": null
+  },
+  {
+    "id": "10033972",
+    "name": "LEFFE Alcoholvrij bier",
+    "brand": "LEFFE",
+    "category": "Food Thema A",
+    "regular_price": 16.18,
+    "discounted_price": 12.14,
+    "quantity": "2 x 6 x 33 cl",
+    "special_conditions": null
+  },
+  {
+    "id": "10033974",
+    "name": "DUVEL Bier giftpack*",
+    "brand": "DUVEL",
+    "category": "Food Thema A",
+    "regular_price": null,
+    "discounted_price": 14.99,
+    "quantity": "4 x 33 cl",
+    "special_conditions": null
+  },
+  {
+    "id": "10033976",
+    "name": "FEVER-TREE Tonic water",
+    "brand": "FEVER-TREE",
+    "category": "Food Thema A",
+    "regular_price": 7.58,
+    "discounted_price": 5.69,
+    "quantity": "2 x 50 cl",
+    "special_conditions": null
+  },
+  {
+    "id": "10033978",
+    "name": "Sterk blond*",
+    "brand": null,
+    "category": "Food Thema A",
+    "regular_price": null,
+    "discounted_price": 5.55,
+    "quantity": "75 cl",
+    "special_conditions": null
+  },
+  {
+    "id": "10033980",
+    "name": "CHOUFFE, LIEFMANS, VEDETT Alcoholvrij bier",
+    "brand": "CHOUFFE, LIEFMANS, VEDETT",
+    "category": "Food Thema A",
+    "regular_price": 11.58,
+    "discounted_price": 8.69,
+    "quantity": "2 x 4 x 25 cl",
+    "special_conditions": null
+  },
+  {
+    "id": "10033982",
+    "name": "Alcoholvrije rum",
+    "brand": null,
+    "category": "Food Thema A",
+    "regular_price": null,
+    "discounted_price": 14.29,
+    "quantity": "70 cl",
+    "special_conditions": null
+  },
+  {
+    "id": "10033591",
+    "name": "SIR JAMES Alcoholvrij aperitief",
+    "brand": "SIR JAMES",
+    "category": "Food Thema A",
+    "regular_price": 4.58,
+    "discounted_price": 3.99,
+    "quantity": "2 x 25 cl",
+    "special_conditions": null
+  },
+  {
+    "id": "10033984",
+    "name": "CORNET Giftpack met glas*",
+    "brand": "CORNET",
+    "category": "Food Thema A",
+    "regular_price": null,
+    "discounted_price": 11.99,
+    "quantity": "4 x 33 cl",
+    "special_conditions": null
+  },
+  {
+    "id": "10033986",
+    "name": "Alcoholvrij bier",
+    "brand": null,
+    "category": "Food Thema A",
+    "regular_price": null,
+    "discounted_price": 5.05,
+    "quantity": "4 x 25 cl",
+    "special_conditions": null
+  },
+  {
+    "id": "10033988",
+    "name": "Tawny porto*",
+    "brand": null,
+    "category": "Food Thema A",
+    "regular_price": null,
+    "discounted_price": 7.99,
+    "quantity": "75 cl",
+    "special_conditions": null
+  },
+  {
+    "id": "10033990",
+    "name": "Amaretto velvet*",
+    "brand": null,
+    "category": "Food Thema A",
+    "regular_price": null,
+    "discounted_price": 14.69,
+    "quantity": "50 cl",
+    "special_conditions": null
+  },
+  {
+    "id": "10033938",
+    "name": "7UP, PEPSI Zero",
+    "brand": "7UP, PEPSI",
+    "category": "Actie op is op ",
+    "regular_price": 38.7,
+    "discounted_price": 25.8,
+    "quantity": "3 x 6 x 1,5 l",
+    "special_conditions": null
+  },
+  {
+    "id": "10033940",
+    "name": "CÔTE D'OR Chocolade",
+    "brand": "CÔTE D'OR",
+    "category": "Actie op is op ",
+    "regular_price": 11.78,
+    "discounted_price": 10.01,
+    "quantity": "2 x 156 g",
+    "special_conditions": null
+  },
+  {
+    "id": "10033942",
+    "name": "Oven baked chips",
+    "brand": null,
+    "category": "Actie op is op ",
+    "regular_price": 3.64,
+    "discounted_price": 2.99,
+    "quantity": "2 x 150 g",
+    "special_conditions": null
+  },
+  {
+    "id": "10033944",
+    "name": "M&M'S Partypack",
+    "brand": "M&M'S",
+    "category": "Actie op is op ",
+    "regular_price": null,
+    "discounted_price": 7.69,
+    "quantity": "675 g",
+    "special_conditions": null
+  },
+  {
+    "id": "10033946",
+    "name": "CÔTE D'OR Minibouchée",
+    "brand": "CÔTE D'OR",
+    "category": "Actie op is op ",
+    "regular_price": 15.18,
+    "discounted_price": 12.9,
+    "quantity": "2 x 158 g",
+    "special_conditions": null
+  },
+  {
+    "id": "10033948",
+    "name": "DETTOL Allesreiniger",
+    "brand": "DETTOL",
+    "category": "Actie op is op ",
+    "regular_price": 9.58,
+    "discounted_price": 4.79,
+    "quantity": "verschillende inhouden",
+    "special_conditions": null
+  },
+  {
+    "id": "10033950",
+    "name": "ARIEL 3-in-1 pods original",
+    "brand": "ARIEL",
+    "category": "Actie op is op ",
+    "regular_price": 57.98,
+    "discounted_price": 28.99,
+    "quantity": "2 x 50 wasbeurten",
+    "special_conditions": null
+  },
+  {
+    "id": "10033952",
+    "name": "DOVE Douchegel",
+    "brand": "DOVE",
+    "category": "Actie op is op ",
+    "regular_price": null,
+    "discounted_price": 5.99,
+    "quantity": "700 ml",
+    "special_conditions": null
+  },
+  {
+    "id": "10033954",
+    "name": "PERRIER Mocktails met fruitsmaak",
+    "brand": "PERRIER",
+    "category": "Actie op is op ",
+    "regular_price": 7.78,
+    "discounted_price": 3.89,
+    "quantity": "2 x 4 x 25 cl",
+    "special_conditions": null
+  },
+  {
+    "id": "10033956",
+    "name": "CÔTE D'OR Mini roc",
+    "brand": "CÔTE D'OR",
+    "category": "Actie op is op ",
+    "regular_price": 15.98,
+    "discounted_price": 13.58,
+    "quantity": "2 x 195 g",
+    "special_conditions": null
+  },
+  {
+    "id": "10033958",
+    "name": "TAHITI Douchegel",
+    "brand": "TAHITI",
+    "category": "Actie op is op ",
+    "regular_price": 13.56,
+    "discounted_price": 6.78,
+    "quantity": "4 x 250 ml",
+    "special_conditions": null
+  },
+  {
+    "id": "10033960",
+    "name": "ROMBOUTS Goudmerk",
+    "brand": "ROMBOUTS",
+    "category": "Actie op is op ",
+    "regular_price": 15.16,
+    "discounted_price": 11.37,
+    "quantity": "4 x 10 stuks",
+    "special_conditions": null
+  },
+  {
+    "id": "10033962",
+    "name": "CROKY Rings",
+    "brand": "CROKY",
+    "category": "Actie op is op ",
+    "regular_price": 7.56,
+    "discounted_price": 5.67,
+    "quantity": "4 x 100 g",
+    "special_conditions": null
+  },
+  {
+    "id": "10033964",
+    "name": "GUYLIAN Chocoladezeevruchten",
+    "brand": "GUYLIAN",
+    "category": "Actie op is op ",
+    "regular_price": null,
+    "discounted_price": 4.99,
+    "quantity": "154 g",
+    "special_conditions": null
+  },
+  {
+    "id": "10033998",
+    "name": "Minikerstster",
+    "brand": null,
+    "category": "Bloemen & planten",
+    "regular_price": null,
+    "discounted_price": 0.99,
+    "quantity": "per stuk",
+    "special_conditions": null
+  },
+  {
+    "id": "10032889",
+    "name": "Kerstster",
+    "brand": null,
+    "category": "Bloemen & planten",
+    "regular_price": null,
+    "discounted_price": 2.79,
+    "quantity": "per stuk",
+    "special_conditions": null
+  },
+  {
+    "id": "10034000",
+    "name": "Groene planten in keramieken toffee",
+    "brand": null,
+    "category": "Bloemen & planten",
+    "regular_price": null,
+    "discounted_price": 5.99,
+    "quantity": "per stuk",
+    "special_conditions": null
+  },
+  {
+    "id": "10034020",
+    "name": "Amaryllis",
+    "brand": null,
+    "category": "Bloemen & planten",
+    "regular_price": null,
+    "discounted_price": 6.99,
+    "quantity": "per stuk",
+    "special_conditions": null
+  },
+  {
+    "id": "10034022",
+    "name": "Phalaenopsis in keramiek",
+    "brand": null,
+    "category": "Bloemen & planten",
+    "regular_price": null,
+    "discounted_price": 5.99,
+    "quantity": "per stuk",
+    "special_conditions": null
+  }
+]
